@@ -1,3 +1,4 @@
+# 这个接口不能用了。 大家洗洗睡吧。
 [下载地址](https://github.com/w1014804721/show/raw/master/show.jar)
 # 说明
 * 该工具用于查看坦白说的好友。
